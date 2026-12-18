@@ -1,3 +1,4 @@
+unofficial and independent fork, sorry no spoons or sporks.
 # StarDeck
 
 StarDeck is an Elgato Stream Deck plugin for Star Citizen. Its keys show live values from the
