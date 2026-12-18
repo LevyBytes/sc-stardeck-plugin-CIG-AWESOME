@@ -1,6 +1,6 @@
 {
   "Name": "StarDeck",
-  "Version": "1.0.0.0",
+  "Version": "1.0.1.0",
   "Author": "Cloud Imperium Games",
   "UUID": "com.cloudimperiumgames.stardeck",
   "Description": "Ship telemetry and action triggers for Star Citizen. Requires the in-game telemetry service to be enabled.",
